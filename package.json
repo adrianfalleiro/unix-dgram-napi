@@ -1,0 +1,14 @@
+{
+  "name": "@adrianfalleiro/unix-dgram-napi",
+  "version": "0.1.0",
+  "main": "unix-dgram-napi.js",
+  "scripts": {
+    "build": "node-gyp rebuild",
+    "configure": "node-gyp configure --debug",
+    "test": "node --test ./test/*.js"
+  },
+  "dependencies": {
+    "node-addon-api": "^8.1.0"
+  },
+  "gypfile": true
+}
